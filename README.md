@@ -118,6 +118,8 @@ Python · Requests · pandas · openpyxl · pytest · API REST
 - [ ] Agendar a execução (GitHub Actions / Agendador de Tarefas)
 - [ ] Versão do mesmo fluxo em **UiPath** e **Power Automate Desktop**
 
+Plano detalhado em [docs/CONTINUAR_DAQUI.md](docs/CONTINUAR_DAQUI.md) e nas [issues do projeto](https://github.com/LorranBRS/meu-projeto-para-rpa/issues).
+
 ---
 
 Dados: [Portal da Transparência - CGU](https://portaldatransparencia.gov.br/), dados públicos do Governo Federal.
