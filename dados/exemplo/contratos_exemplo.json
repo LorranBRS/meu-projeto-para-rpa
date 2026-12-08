@@ -1,0 +1,1454 @@
+[
+  {
+    "id": 100001,
+    "numero": "000012026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000001/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-04",
+    "dataInicioVigencia": "2026-03-09",
+    "dataFimVigencia": "2027-03-09",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Zeta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Zeta LTDA",
+      "cnpjFormatado": "00.000.006/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 117971.34,
+    "valorFinalCompra": 117971.34
+  },
+  {
+    "id": 100002,
+    "numero": "000022026",
+    "objeto": "Prestação de serviços de limpeza e conservação",
+    "numeroProcesso": "23000.000002/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-05-20",
+    "dataInicioVigencia": "2026-05-25",
+    "dataFimVigencia": "2027-05-25",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Zeta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Zeta LTDA",
+      "cnpjFormatado": "00.000.006/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 110195.76,
+    "valorFinalCompra": 110195.76
+  },
+  {
+    "id": 100003,
+    "numero": "000032026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000003/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-01",
+    "dataInicioVigencia": "2026-03-06",
+    "dataFimVigencia": "2027-03-06",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 47968.76,
+    "valorFinalCompra": 47968.76
+  },
+  {
+    "id": 100004,
+    "numero": "000042026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000004/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Dispensa de Licitação",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-06-29",
+    "dataInicioVigencia": "2026-07-04",
+    "dataFimVigencia": "2027-07-04",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 513895.66,
+    "valorFinalCompra": 513895.66
+  },
+  {
+    "id": 100005,
+    "numero": "000052026",
+    "objeto": "Manutenção predial preventiva e corretiva",
+    "numeroProcesso": "23000.000005/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-01-02",
+    "dataInicioVigencia": "2026-01-07",
+    "dataFimVigencia": "2027-01-07",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Beta S.A.",
+      "razaoSocialReceita": "Fornecedor Exemplo Beta S.A.",
+      "cnpjFormatado": "00.000.002/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 415303.96,
+    "valorFinalCompra": 415303.96
+  },
+  {
+    "id": 100006,
+    "numero": "000062026",
+    "objeto": "Manutenção predial preventiva e corretiva",
+    "numeroProcesso": "23000.000006/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-02-25",
+    "dataInicioVigencia": "2026-03-02",
+    "dataFimVigencia": "2027-03-02",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Zeta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Zeta LTDA",
+      "cnpjFormatado": "00.000.006/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 391900.67,
+    "valorFinalCompra": 391900.67
+  },
+  {
+    "id": 100007,
+    "numero": "000072026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000007/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-30",
+    "dataInicioVigencia": "2026-04-04",
+    "dataFimVigencia": "2027-04-04",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 101616.34,
+    "valorFinalCompra": 101616.34
+  },
+  {
+    "id": 100008,
+    "numero": "000082026",
+    "objeto": "Prestação de serviços de limpeza e conservação",
+    "numeroProcesso": "23000.000008/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-07",
+    "dataInicioVigencia": "2026-04-12",
+    "dataFimVigencia": "2027-04-12",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 662163.97,
+    "valorFinalCompra": 662163.97
+  },
+  {
+    "id": 100009,
+    "numero": "000092026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000009/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-03",
+    "dataInicioVigencia": "2026-04-08",
+    "dataFimVigencia": "2027-04-08",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Gama ME",
+      "razaoSocialReceita": "Fornecedor Exemplo Gama ME",
+      "cnpjFormatado": "00.000.003/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 749876.1,
+    "valorFinalCompra": 749876.1
+  },
+  {
+    "id": 100010,
+    "numero": "000102026",
+    "objeto": "Prestação de serviços de limpeza e conservação",
+    "numeroProcesso": "23000.000010/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-16",
+    "dataInicioVigencia": "2026-03-21",
+    "dataFimVigencia": "2027-03-21",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Zeta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Zeta LTDA",
+      "cnpjFormatado": "00.000.006/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 81208.53,
+    "valorFinalCompra": 81208.53
+  },
+  {
+    "id": 100011,
+    "numero": "000112026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000011/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-04",
+    "dataInicioVigencia": "2026-04-09",
+    "dataFimVigencia": "2027-04-09",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 354511.08,
+    "valorFinalCompra": 354511.08
+  },
+  {
+    "id": 100012,
+    "numero": "000122026",
+    "objeto": "Licenciamento de software de gestão",
+    "numeroProcesso": "23000.000012/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-06-24",
+    "dataInicioVigencia": "2026-06-29",
+    "dataFimVigencia": "2027-06-29",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Gama ME",
+      "razaoSocialReceita": "Fornecedor Exemplo Gama ME",
+      "cnpjFormatado": "00.000.003/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 204366.19,
+    "valorFinalCompra": 204366.19
+  },
+  {
+    "id": 100013,
+    "numero": "000132026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000013/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Dispensa de Licitação",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-04",
+    "dataInicioVigencia": "2026-03-09",
+    "dataFimVigencia": "2027-03-09",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Épsilon EIRELI",
+      "razaoSocialReceita": "Fornecedor Exemplo Épsilon EIRELI",
+      "cnpjFormatado": "00.000.005/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 578780.89,
+    "valorFinalCompra": 578780.89
+  },
+  {
+    "id": 100014,
+    "numero": "000142026",
+    "objeto": "Licenciamento de software de gestão",
+    "numeroProcesso": "23000.000014/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-02-26",
+    "dataInicioVigencia": "2026-03-03",
+    "dataFimVigencia": "2027-03-03",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 257554.09,
+    "valorFinalCompra": 297017.63
+  },
+  {
+    "id": 100015,
+    "numero": "000152026",
+    "objeto": "Locação de veículos com motorista",
+    "numeroProcesso": "23000.000015/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-22",
+    "dataInicioVigencia": "2026-03-27",
+    "dataFimVigencia": "2027-03-27",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 221562.3,
+    "valorFinalCompra": 221562.3
+  },
+  {
+    "id": 100016,
+    "numero": "000162026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000016/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Concorrência",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-22",
+    "dataInicioVigencia": "2026-03-27",
+    "dataFimVigencia": "2027-03-27",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 205664.9,
+    "valorFinalCompra": 242983.85
+  },
+  {
+    "id": 100017,
+    "numero": "000172026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000017/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-09",
+    "dataInicioVigencia": "2026-03-14",
+    "dataFimVigencia": "2027-03-14",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 368156.07,
+    "valorFinalCompra": 411903.24
+  },
+  {
+    "id": 100018,
+    "numero": "000182026",
+    "objeto": "Locação de veículos com motorista",
+    "numeroProcesso": "23000.000018/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-05-30",
+    "dataInicioVigencia": "2026-06-04",
+    "dataFimVigencia": "2027-06-04",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Zeta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Zeta LTDA",
+      "cnpjFormatado": "00.000.006/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 514003.96,
+    "valorFinalCompra": 514003.96
+  },
+  {
+    "id": 100019,
+    "numero": "000192026",
+    "objeto": "Prestação de serviços de limpeza e conservação",
+    "numeroProcesso": "23000.000019/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-05-07",
+    "dataInicioVigencia": "2026-05-12",
+    "dataFimVigencia": "2027-05-12",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 338556.87,
+    "valorFinalCompra": 362509.69
+  },
+  {
+    "id": 100020,
+    "numero": "000202026",
+    "objeto": "Locação de veículos com motorista",
+    "numeroProcesso": "23000.000020/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-06-24",
+    "dataInicioVigencia": "2026-06-29",
+    "dataFimVigencia": "2027-06-29",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 154500.36,
+    "valorFinalCompra": 154500.36
+  },
+  {
+    "id": 100021,
+    "numero": "000212026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000021/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-30",
+    "dataInicioVigencia": "2026-05-05",
+    "dataFimVigencia": "2027-05-05",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 358595.23,
+    "valorFinalCompra": 358595.23
+  },
+  {
+    "id": 100022,
+    "numero": "000222026",
+    "objeto": "Licenciamento de software de gestão",
+    "numeroProcesso": "23000.000022/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-01-30",
+    "dataInicioVigencia": "2026-02-04",
+    "dataFimVigencia": "2027-02-04",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Épsilon EIRELI",
+      "razaoSocialReceita": "Fornecedor Exemplo Épsilon EIRELI",
+      "cnpjFormatado": "00.000.005/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 777486.14,
+    "valorFinalCompra": 777486.14
+  },
+  {
+    "id": 100023,
+    "numero": "000232026",
+    "objeto": "Locação de veículos com motorista",
+    "numeroProcesso": "23000.000023/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-17",
+    "dataInicioVigencia": "2026-03-22",
+    "dataFimVigencia": "2027-03-22",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Gama ME",
+      "razaoSocialReceita": "Fornecedor Exemplo Gama ME",
+      "cnpjFormatado": "00.000.003/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 696366.88,
+    "valorFinalCompra": 696366.88
+  },
+  {
+    "id": 100024,
+    "numero": "000242026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000024/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-09",
+    "dataInicioVigencia": "2026-03-14",
+    "dataFimVigencia": "2027-03-14",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 22855.88,
+    "valorFinalCompra": 22855.88
+  },
+  {
+    "id": 100025,
+    "numero": "000252026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000025/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-06-13",
+    "dataInicioVigencia": "2026-06-18",
+    "dataFimVigencia": "2027-06-18",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Épsilon EIRELI",
+      "razaoSocialReceita": "Fornecedor Exemplo Épsilon EIRELI",
+      "cnpjFormatado": "00.000.005/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 823112.5,
+    "valorFinalCompra": 901116.17
+  },
+  {
+    "id": 100026,
+    "numero": "000262026",
+    "objeto": "Prestação de serviços de limpeza e conservação",
+    "numeroProcesso": "23000.000026/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-05-16",
+    "dataInicioVigencia": "2026-05-21",
+    "dataFimVigencia": "2027-05-21",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Beta S.A.",
+      "razaoSocialReceita": "Fornecedor Exemplo Beta S.A.",
+      "cnpjFormatado": "00.000.002/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 154498.56,
+    "valorFinalCompra": 174723.48
+  },
+  {
+    "id": 100027,
+    "numero": "000272026",
+    "objeto": "Manutenção predial preventiva e corretiva",
+    "numeroProcesso": "23000.000027/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-03",
+    "dataInicioVigencia": "2026-04-08",
+    "dataFimVigencia": "2027-04-08",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Gama ME",
+      "razaoSocialReceita": "Fornecedor Exemplo Gama ME",
+      "cnpjFormatado": "00.000.003/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 449973.02,
+    "valorFinalCompra": 449973.02
+  },
+  {
+    "id": 100028,
+    "numero": "000282026",
+    "objeto": "Licenciamento de software de gestão",
+    "numeroProcesso": "23000.000028/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Dispensa de Licitação",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-01-22",
+    "dataInicioVigencia": "2026-01-27",
+    "dataFimVigencia": "2027-01-27",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Beta S.A.",
+      "razaoSocialReceita": "Fornecedor Exemplo Beta S.A.",
+      "cnpjFormatado": "00.000.002/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 70974.15,
+    "valorFinalCompra": 84604.2
+  },
+  {
+    "id": 100029,
+    "numero": "000292026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000029/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Concorrência",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-02-02",
+    "dataInicioVigencia": "2026-02-07",
+    "dataFimVigencia": "2027-02-07",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 880626.35,
+    "valorFinalCompra": 880626.35
+  },
+  {
+    "id": 100030,
+    "numero": "000302026",
+    "objeto": "Manutenção predial preventiva e corretiva",
+    "numeroProcesso": "23000.000030/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-05-16",
+    "dataInicioVigencia": "2026-05-21",
+    "dataFimVigencia": "2027-05-21",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 853226.84,
+    "valorFinalCompra": 853226.84
+  },
+  {
+    "id": 100031,
+    "numero": "000312026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000031/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Concorrência",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-06-26",
+    "dataInicioVigencia": "2026-07-01",
+    "dataFimVigencia": "2027-07-01",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 868639.36,
+    "valorFinalCompra": 1010479.29
+  },
+  {
+    "id": 100032,
+    "numero": "000322026",
+    "objeto": "Locação de veículos com motorista",
+    "numeroProcesso": "23000.000032/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-06",
+    "dataInicioVigencia": "2026-04-11",
+    "dataFimVigencia": "2027-04-11",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Gama ME",
+      "razaoSocialReceita": "Fornecedor Exemplo Gama ME",
+      "cnpjFormatado": "00.000.003/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 371113.22,
+    "valorFinalCompra": 371113.22
+  },
+  {
+    "id": 100033,
+    "numero": "000332026",
+    "objeto": "Prestação de serviços de limpeza e conservação",
+    "numeroProcesso": "23000.000033/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-28",
+    "dataInicioVigencia": "2026-04-02",
+    "dataFimVigencia": "2027-04-02",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Delta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Delta LTDA",
+      "cnpjFormatado": "00.000.004/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 126483.69,
+    "valorFinalCompra": 126483.69
+  },
+  {
+    "id": 100034,
+    "numero": "000342026",
+    "objeto": "Licenciamento de software de gestão",
+    "numeroProcesso": "23000.000034/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Concorrência",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-01-19",
+    "dataInicioVigencia": "2026-01-24",
+    "dataFimVigencia": "2027-01-24",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Épsilon EIRELI",
+      "razaoSocialReceita": "Fornecedor Exemplo Épsilon EIRELI",
+      "cnpjFormatado": "00.000.005/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 222500.96,
+    "valorFinalCompra": 222500.96
+  },
+  {
+    "id": 100035,
+    "numero": "000352026",
+    "objeto": "Fornecimento de material de expediente",
+    "numeroProcesso": "23000.000035/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-01-19",
+    "dataInicioVigencia": "2026-01-24",
+    "dataFimVigencia": "2027-01-24",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 221468.77,
+    "valorFinalCompra": 261099.57
+  },
+  {
+    "id": 100036,
+    "numero": "000362026",
+    "objeto": "Licenciamento de software de gestão",
+    "numeroProcesso": "23000.000036/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Inexigibilidade",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-02-03",
+    "dataInicioVigencia": "2026-02-08",
+    "dataFimVigencia": "2027-02-08",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Gama ME",
+      "razaoSocialReceita": "Fornecedor Exemplo Gama ME",
+      "cnpjFormatado": "00.000.003/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 608700.44,
+    "valorFinalCompra": 608700.44
+  },
+  {
+    "id": 100037,
+    "numero": "000372026",
+    "objeto": "Prestação de serviços de limpeza e conservação",
+    "numeroProcesso": "23000.000037/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-02-18",
+    "dataInicioVigencia": "2026-02-23",
+    "dataFimVigencia": "2027-02-23",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Épsilon EIRELI",
+      "razaoSocialReceita": "Fornecedor Exemplo Épsilon EIRELI",
+      "cnpjFormatado": "00.000.005/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 435950.5,
+    "valorFinalCompra": 510552.33
+  },
+  {
+    "id": 100038,
+    "numero": "000382026",
+    "objeto": "Manutenção predial preventiva e corretiva",
+    "numeroProcesso": "23000.000038/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Concorrência",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-30",
+    "dataInicioVigencia": "2026-05-05",
+    "dataFimVigencia": "2027-05-05",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Zeta LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Zeta LTDA",
+      "cnpjFormatado": "00.000.006/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 399325.04,
+    "valorFinalCompra": 399325.04
+  },
+  {
+    "id": 100039,
+    "numero": "000392026",
+    "objeto": "Licenciamento de software de gestão",
+    "numeroProcesso": "23000.000039/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-14",
+    "dataInicioVigencia": "2026-04-19",
+    "dataFimVigencia": "2027-04-19",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 612560.8,
+    "valorFinalCompra": 652231.88
+  },
+  {
+    "id": 100040,
+    "numero": "000402026",
+    "objeto": "Aquisição de equipamentos de informática",
+    "numeroProcesso": "23000.000040/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Dispensa de Licitação",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-04-25",
+    "dataInicioVigencia": "2026-04-30",
+    "dataFimVigencia": "2027-04-30",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 238817.57,
+    "valorFinalCompra": 238817.57
+  },
+  {
+    "id": 100901,
+    "numero": "009012026",
+    "objeto": "Construção de edifício administrativo",
+    "numeroProcesso": "23000.000901/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-10",
+    "dataInicioVigencia": "2026-03-15",
+    "dataFimVigencia": "2027-03-15",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Ômega S.A.",
+      "razaoSocialReceita": "Fornecedor Exemplo Ômega S.A.",
+      "cnpjFormatado": "00.000.007/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 2000000.0,
+    "valorFinalCompra": 2000000.0
+  },
+  {
+    "id": 100902,
+    "numero": "009022026",
+    "objeto": "Ampliação de rede elétrica",
+    "numeroProcesso": "23000.000902/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-10",
+    "dataInicioVigencia": "2026-03-15",
+    "dataFimVigencia": "2027-03-15",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Ômega S.A.",
+      "razaoSocialReceita": "Fornecedor Exemplo Ômega S.A.",
+      "cnpjFormatado": "00.000.007/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 1500000.0,
+    "valorFinalCompra": 2100000.0
+  },
+  {
+    "id": 100903,
+    "numero": "009032026",
+    "objeto": "Contrato com valor não informado",
+    "numeroProcesso": "23000.000903/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Dispensa de Licitação",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-10",
+    "dataInicioVigencia": "2026-03-15",
+    "dataFimVigencia": "2027-03-15",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Alfa LTDA",
+      "razaoSocialReceita": "Fornecedor Exemplo Alfa LTDA",
+      "cnpjFormatado": "00.000.001/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 0,
+    "valorFinalCompra": 0
+  },
+  {
+    "id": 100904,
+    "numero": "009042026",
+    "objeto": "Serviço com vigência digitada errada",
+    "numeroProcesso": "23000.000904/2026-00",
+    "situacaoContrato": "Ativo",
+    "modalidadeCompra": "Pregão",
+    "unidadeGestora": {
+      "codigo": "999999",
+      "nome": "UNIDADE GESTORA DE EXEMPLO",
+      "orgaoVinculado": {
+        "codigoSIAFI": "99999",
+        "sigla": "OEX",
+        "nome": "Órgão de Exemplo"
+      },
+      "orgaoMaximo": {
+        "codigo": "99000",
+        "sigla": "MEX",
+        "nome": "Ministério de Exemplo"
+      }
+    },
+    "dataAssinatura": "2026-03-10",
+    "dataInicioVigencia": "2026-03-15",
+    "dataFimVigencia": "2026-02-08",
+    "fornecedor": {
+      "nome": "Fornecedor Exemplo Beta S.A.",
+      "razaoSocialReceita": "Fornecedor Exemplo Beta S.A.",
+      "cnpjFormatado": "00.000.002/0001-00",
+      "tipo": "PESSOA JURÍDICA"
+    },
+    "valorInicialCompra": 50000,
+    "valorFinalCompra": 50000
+  }
+]
